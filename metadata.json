@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Web Voyager",
+  "description": "A web browser-like application showcasing the power of the Gemini API. Explore features like advanced chat, search grounding, image and video generation, real-time voice conversations, and more in a sleek, modern interface.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
